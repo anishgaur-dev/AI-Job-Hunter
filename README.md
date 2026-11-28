@@ -31,3 +31,13 @@ AI Job Hunter helps students and freshers discover relevant job opportunities, a
 
    ```bash
    git clone https://github.com/anishgaur-dev/AI-Job-Hunter.git
+
+   ## 📸 Application Screenshots
+
+![Dashboard](Screenshot%202026-11-28%20194645.png)
+
+![Job Search](Screenshot%202026-11-28%20194726.png)
+
+![Resume Matching](Screenshot%202026-11-28%20194745.png)
+
+![Application Tracker](Screenshot%202026-11-28%20194752.png)
